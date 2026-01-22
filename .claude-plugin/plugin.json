@@ -1,0 +1,9 @@
+{
+  "name": "knowledge-manager",
+  "description": "Project knowledge management with ADRs and issue resolutions",
+  "version": "0.0.1",
+  "author": {
+    "name": "Oleksii Kurinny",
+    "email": "okurinny@redhat.com"
+  }
+}

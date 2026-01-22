@@ -1,0 +1,15 @@
+{
+  "description": "Knowledge Manager hooks for auto-loading project knowledge",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/handlers/session-start.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "knowledge-manager-local",
+  "owner": {
+    "name": "Oleksii Kurinny",
+    "email": "okurinny@redhat.com"
+  },
+  "description": "Local marketplace for Knowledge Manager plugin",
+  "version": "0.0.1",
+  "plugins": [
+    {
+      "name": "knowledge-manager",
+      "source": "./knowledge-manager",
+      "description": "Two-scope knowledge management system for documenting architectural decisions, issue resolutions, and common patterns",
+      "category": "productivity",
+      "version": "0.0.1",
+      "author": {
+        "name": "Oleksii Kurinny",
+        "email": "okurinny@redhat.com"
+      }
+    }
+  ]
+}
